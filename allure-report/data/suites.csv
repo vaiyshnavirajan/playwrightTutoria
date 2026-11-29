@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","28941","validate login","chromium","2026-11-29","passed","2026-11-29","pass multiple data > login with different users - 3","datadriventestdata.spec.js","",""
+"","24153","validate login","chromium","2026-11-29","passed","2026-11-29","pass multiple data > login with different users - 1","datadriventestdata.spec.js","",""
+"","25417","validate login","chromium","2026-11-29","passed","2026-11-29","pass multiple data > login with different users - 2","datadriventestdata.spec.js","",""
