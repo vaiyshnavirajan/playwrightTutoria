@@ -2,19 +2,18 @@ class LoginPage
 {
     constructor(page)
     {
-        this.page=page;
-        this.username="//input[@type='email']";
-        this.password="//input[@type='password']";
-        this.loginbtn="//button[@type='submit']";
+        this.page = page;
+        this.username= page.locator("//input[@type='email']");
+        this.password= page.locator("//input[@type='password']");
+        this.loginbtn=page.locator("//button[@type='submit']");
     
     }
 
     async loginToApplication(usrname,pwd){
        
-        await this.page.fill(this.username,usrname)
-        await this.page.fill(this.password,pwd)
-        await this.page.click(this.loginbtn)
-
+        await this.username.fill(usrname);
+        await this.password.fill(pwd)
+        await this.loginbtn.click();
     }
 
 }

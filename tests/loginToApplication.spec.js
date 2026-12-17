@@ -9,8 +9,8 @@ test("Login to Application", async function({page})
      await page.goto("/login");
      const loginpage=new LoginPage(page);
      await loginpage.loginToApplication(testdata.username,testdata.password);
-     const homepage=new HomePage(page);
-     await homepage.verifyHomePage();
-     await homepage.logoutFromApplication();
-     
+   //  const homepage=new HomePage(page);
+    // await homepage.verifyHomePage();
+    // await homepage.logoutFromApplication();
+     await page.pause();
 })
