@@ -22,7 +22,7 @@ await page.locator("//button[text()='Create New Rule']").click()
 await page.locator("//input[contains(@name,'FCAPID')]").type("80000-CC99033-0", {delay:200})
 //await page.waitForSelector("")
 
-await page.pause();
-page.loca
+//await page.pause();
+
 
 })
